@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+tensorflow
+opencv-python
+numpy
+pandas
+pydicom
+pillow
+python-multipart
+sqlalchemy
+psycopg2-binary
+bcrypt
+python-jose[cryptography]
+passlib[bcrypt]
+python-decouple

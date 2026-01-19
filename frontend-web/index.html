@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alzheimer's Detection</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="login" class="container">
+        <h1>Alzheimer's Detection System</h1>
+        <p class="disclaimer">Educational Purpose Only - Not a Medical Diagnosis</p>
+        <input type="email" id="email" placeholder="Email" class="input-field">
+        <input type="password" id="password" placeholder="Password" class="input-field">
+        <button onclick="login()" class="btn">Login</button>
+        <button onclick="showRegister()" class="btn btn-secondary">Register</button>
+    </div>
+
+    <div id="register" class="container hidden">
+        <h1>Create Account</h1>
+        <input type="email" id="regEmail" placeholder="Email" class="input-field">
+        <input type="password" id="regPassword" placeholder="Password" class="input-field">
+        <button onclick="register()" class="btn">Register</button>
+        <button onclick="showLogin()" class="btn btn-secondary">Back to Login</button>
+    </div>
+
+    <div id="main" class="container hidden">
+        <h1>Upload Brain Scan</h1>
+        <p class="disclaimer">Disclaimer: For Educational Purposes Only</p>
+        <input type="file" id="fileInput" accept="image/*,.dcm" class="input-field">
+        <button onclick="uploadScan()" class="btn">Upload and Analyze</button>
+        <div id="result" class="result-box hidden"></div>
+        <button onclick="viewHistory()" class="btn btn-secondary">View History</button>
+        <button onclick="logout()" class="btn btn-logout">Logout</button>
+        <div id="history" class="history-box hidden"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
